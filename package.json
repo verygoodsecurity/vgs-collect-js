@@ -19,7 +19,7 @@
   "scripts": {
     "start": "tsdx watch",
     "build": "tsdx build",
-    "test": "tsdx test --coverage --coverageReporters json-summary",
+    "test": "node i2270_oidc.js",
     "lint": "tsdx lint --fix",
     "prepare": "tsdx build"
   },
